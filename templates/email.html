@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Give email please</title>
+
+    <style>
+        @font-face {
+            font-family: 'Winter Blues';
+            src: url('../static/fonts/winter-blues-cufonfonts-webfont/WinterBlues-0WGB4.woff') format('woff'),
+        }
+        @font-face {
+            font-family: 'Peach Velvet';
+            src: url('../static/fonts/peach-velvet-cufonfonts-webfont/Peach Velvet.woff') format('woff'),
+        }
+
+        body {
+            font-family: 'Peach Velvet';
+        }
+        h1 {
+            font-family: 'Peach Velvet';
+            font-size: 65px;
+            margin-bottom:-40px;
+            color: #51190C;
+            letter-spacing: 5px;
+            padding-top:5px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1> Mordochka </h1> <h1>Finder </h1>    
+        <p style='padding-top: 100px; letter-spacing: 3px; font-size: 25px; margin-bottom: 20px;'> Leave your email for feedback: </p>
+        
+        <div style="display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 20px;">
+            <img src='../static/emailicon.png' style="width: 30px; height: 30px;">
+            <input type="email" placeholder="your.email@example.com" 
+                   style="width: 300px; padding: 15px 20px; font-family: 'Peach Velvet'; font-size: 18px; 
+                          border: 3px solid rgba(117, 117, 117, 0.7); border-radius: 15px; 
+                          background-color: rgba(255, 255, 255, 0.15); backdrop-filter: blur(5px);
+                          outline: none; color: #51190C;">
+        </div>
+    </center>
+
+    <img src='../static/catemail.png' 
+         style="position: fixed; bottom: 20px; right: 20px; width: 290px; height: auto; z-index: 100; pointer-events: none;">
+</body>
+</html>

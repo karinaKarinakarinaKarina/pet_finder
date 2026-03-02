@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not found</title>
+
+    <style>
+        @font-face {
+            font-family: 'Winter Blues';
+            src: url('../static/fonts/winter-blues-cufonfonts-webfont/WinterBlues-0WGB4.woff') format('woff'),
+        }
+        @font-face {
+            font-family: 'Peach Velvet';
+            src: url('../static/fonts/peach-velvet-cufonfonts-webfont/Peach Velvet.woff') format('woff'),
+        }
+
+        body {
+            font-family: 'Peach Velvet';
+        }
+        h1 {
+            font-family: 'Peach Velvet';
+            font-size: 65px;
+            margin-bottom:-40px;
+            color: #51190C;
+            letter-spacing: 5px;
+            padding-top:5px;
+        }
+                .upload-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 210px;
+            height: 100px;
+            border: 5px solid rgba(117, 117, 117, 0.7); 
+            border-radius: 20px;
+            background-color: rgba(255, 255, 255, 0.15); 
+            backdrop-filter: blur(17px); 
+            -webkit-backdrop-filter: blur(8px);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 0;
+            text-decoration: none;
+        }
+
+        .upload-button:hover {
+            background-color: rgba(117, 117, 117, 0.1);
+        }
+
+        .upload-button:active {
+            background-color: rgba(117, 117, 117, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1> Mordochka </h1> <h1>Finder </h1>
+
+        <div style="position: fixed; top: 38%; left: 50%; transform: translate(-50%, -50%); width: 80%; max-width: 800px; text-align: center; z-index: 10; pointer-events: none;">
+            <p style="font-size: 28px; line-height: 1.4; margin: 0; text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);">
+                We haven't met your friend yet, but you can upload his photo to our database and we will send you a notification if he is found.
+            </p>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: center; gap: 40px; margin-top: 0px;">
+            
+            <img src='../static/uploadicon.png' style="width: 48px; height: 48px;">
+            <button class="upload-button" style="display: flex; align-items: center; justify-content: center; gap: 10px;">
+                <span style='font-family: Peach Velvet; font-size: 35px;'>Upload</span>
+            </button>
+
+            <div style="margin-top: 200px;"> 
+                <img src='../static/dog.png' style="width: 370px; height: auto; display: block;">
+            </div>
+
+            <button class="upload-button" style="display: flex; align-items: center; justify-content: center; gap: 10px;">
+                <span style='font-family: Peach Velvet;font-size: 35px;'>Leave</span>
+            </button>
+            <img src='../static/exiticon.png' style="width: 48px; height: 48px;">
+
+        </div>
+
+    </center>
+</body>
+</html>

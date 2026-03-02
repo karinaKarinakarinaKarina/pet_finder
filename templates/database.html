@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our database</title>
+
+    <style>
+        @font-face {
+            font-family: 'Winter Blues';
+            src: url('../static/fonts/winter-blues-cufonfonts-webfont/WinterBlues-0WGB4.woff') format('woff'),
+        }
+        @font-face {
+            font-family: 'Peach Velvet';
+            src: url('../static/fonts/peach-velvet-cufonfonts-webfont/Peach Velvet.woff') format('woff'),
+        }
+
+        body {
+            font-family: 'Peach Velvet';
+        }
+        h1 {
+            font-family: 'Peach Velvet';
+            font-size: 65px;
+            margin-bottom:-60px;
+            color: #51190C;
+            letter-spacing: 5px;
+            padding-top: -0px;
+        }
+                .filters {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 100px 0 40px 0;
+        }
+
+        .filter-btn {
+            font-family: 'Peach Velvet';
+            font-size: 24px;
+            cursor: pointer;
+            padding: 5px 15px;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn.active {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        .photo-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 65px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0px;
+        }
+
+        .photo-item {
+            width: 320px;
+            height: 300px;
+            border: 5px solid rgba(117, 117, 117, 0.7);
+            border-radius: 20px;
+            background-color: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .photo-item span {
+            font-family: 'Peach Velvet';
+            color: rgba(117, 117, 117, 0.5);
+            font-size: 18px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1> Mordochka </h1> <h1>Finder </h1>    
+
+
+        </div>
+    </center>
+
+    <div class="filters">
+        <div class="filter-btn active" onclick="filterPhotos('all')" style='font-size:30px'>all</div>
+        <div class="filter-btn" onclick="filterPhotos('cats')" style='font-size:30px'>cats</div>
+        <div class="filter-btn" onclick="filterPhotos('dogs')" style='font-size:30px'>dogs</div>
+    </div>
+
+    <div class="photo-grid" id="photoGrid">
+        <div class="photo-item" data-category="cats">
+            <img src="" alt="Cat 1">
+        </div>
+        <div class="photo-item" data-category="dogs">
+            <img src="" alt="Dog 1">
+        </div>
+        <div class="photo-item" data-category="cats">
+            <img src="" alt="Cat 2">
+        </div>
+        
+        <div class="photo-item" data-category="dogs">
+            <img src="" alt="Dog 2">
+        </div>
+        <div class="photo-item" data-category="cats">
+            <img src="" alt="Cat 3">
+        </div>
+        <div class="photo-item" data-category="dogs">
+            <img src="" alt="Dog 3">
+        </div>
+    </div>
+
+    <script>
+        function filterPhotos(category) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent === category) {
+                    btn.classList.add('active');
+                }
+            });
+
+            const photos = document.querySelectorAll('.photo-item');
+            photos.forEach(photo => {
+                if (category === 'all') {
+                    photo.style.display = 'flex';
+                } else {
+                    if (photo.dataset.category === category) {
+                        photo.style.display = 'flex';
+                    } else {
+                        photo.style.display = 'none';
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
